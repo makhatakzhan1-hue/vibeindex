@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Explore a curated directory of popular GitHub tools for building websites with AI. Compare stars, learn how to get started, and bookmark projects.">
+<title>VibeIndex — Vibe coding tools</title>
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="data.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="./"><img src="mark.svg" width="36" height="34" alt="">VibeIndex</a>
+<nav aria-label="Main"><button id="explore" aria-pressed="true"><i data-icon="compass"></i>Explore</button><button id="saved" aria-pressed="false"><i data-icon="bookmark"></i>Saved<span id="count">0</span></button></nav>
+<span class="separator"></span><button id="theme" aria-label="Switch to dark mode" title="Switch to dark mode"></button>
+</div></header>
+<main class="wrap">
+<section class="hero">
+<h1>Vibe coding tools<svg viewBox="0 0 34 34" aria-hidden="true" fill="#2866f5"><path d="M10 4h4v6h4v4h6v4h-6v4h-4v6h-4v-6H6v-4H0v-4h6v-4h4zM26 0h3v4h4v3h-4v4h-3V7h-4V4h4zm-1 23h3v3h3v3h-3v3h-3v-3h-3v-3h3z"/></svg></h1>
+<p>Discover top GitHub projects for building websites with AI.</p>
+<div class="search"><i data-icon="search"></i><input type="search" autocomplete="off" placeholder="Search tools or keywords..." aria-label="Search tools" id="query"><kbd>/</kbd><button id="clear" aria-label="Clear search" hidden><i data-icon="close"></i></button></div>
+</section>
+<div class="toolbar">
+<div role="group" aria-label="Categories" id="categories"></div>
+<label class="sort"><i data-icon="sort"></i><select aria-label="Sort tools" id="sort"><option value="stars">Most stars</option><option value="forks">Most forks</option><option value="alpha">Name A–Z</option></select><i data-icon="down"></i></label>
+</div>
+<h2 class="sr" aria-live="polite" id="result"></h2>
+<section id="cards" aria-label="Projects"></section>
+<div id="empty" hidden><h2></h2><p></p><button id="reset" class="primary">Show all tools</button></div>
+</main>
+<footer class="wrap"><span>GitHub stats from December 17, 2026</span><button id="about">How projects are selected</button></footer>
+<dialog id="dialog" aria-labelledby="dialogTitle"><button id="close" aria-label="Close"><i data-icon="close"></i></button><div id="detail"></div></dialog>
+</body></html>
+
